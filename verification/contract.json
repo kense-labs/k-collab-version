@@ -1,0 +1,8 @@
+{
+  "scope": "文档线性版本历史账本，提交新版本强制 parent_ver == latest_ver 拒绝分叉过期提交，支持按范围列出历史版本。",
+  "domain": "线性提交、过期父版本拒绝与历史查询范围共 16 组版本历史验证。",
+  "mutant": [
+    "    if parent_ver != h.latest_ver {",
+    "    if parent_ver > h.latest_ver {"
+  ]
+}
