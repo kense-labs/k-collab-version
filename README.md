@@ -1,6 +1,6 @@
 # k-collab-version
 
-K1918 · 文档版本历史 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1918 · 文档版本历史 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 文档线性版本历史账本，提交新版本强制 parent_ver == latest_ver 拒绝分叉过期提交，支持按范围列出历史版本。
 
@@ -11,7 +11,7 @@ K1918 · 文档版本历史 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import collab_version;`：
 
 ```sh
-k add kense-labs/k-collab-version --version "^0.1.0"
+k add kense-labs/k-collab-version --version "^0.1.1"
 k lock
 k audit
 ```
