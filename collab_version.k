@@ -1,7 +1,7 @@
 namespace collab_version;
 
 import std;
-import .internal.core;
+import .internal.collab_version_core;
 
 struct VersionHistory {
     latest_ver: i64     = 1,
@@ -37,6 +37,6 @@ fn list_versions(h: VersionHistory&, min_ver: i64, max_ver: i64) -> HistoryView 
     if min_ver < 1 || max_ver < min_ver {
         return HistoryView { ok: false, rc: 3, latest_ver: h.latest_ver, matched_count: 0 };
     }
-    let cnt = core::count_in_range(h.vers[..], h.count, min_ver, max_ver);
+    let cnt = collab_version_core::count_in_range(h.vers[..], h.count, min_ver, max_ver);
     return HistoryView { ok: true, rc: 0, latest_ver: h.latest_ver, matched_count: cnt };
 }
